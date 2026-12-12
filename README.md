@@ -50,6 +50,10 @@ The selected Random Forest model, using a classification threshold of 0.3, achie
 | Recall | 64.71% |
 | F1-score | 65.67% |
 
+### Model Performance
+
+![Model Metrics](images/model_metrics.png)
+
 ### Confusion Matrix
 
 | | Predicted: No Failure | Predicted: Failure |
@@ -57,7 +61,13 @@ The selected Random Forest model, using a classification threshold of 0.3, achie
 | Actual: No Failure | 1910 | 22 |
 | Actual: Failure | 24 | 44 |
 
+![Confusion Matrix](images/confusion_matrix.png)
+
 The model identified 44 out of 68 failure cases in the test set.
+
+### Failure Distribution
+
+![Failure Distribution](images/failure_distribution.png)
 
 ### Feature Importance
 
@@ -68,6 +78,8 @@ The permutation importance analysis identified the following variables as the mo
 3. Tool wear
 4. Air temperature
 5. Process temperature
+
+![Feature Importance](images/feature_importance.png)
 
 These results describe the model's behavior and do not establish causal relationships.
 
